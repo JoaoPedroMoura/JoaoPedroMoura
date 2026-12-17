@@ -21,10 +21,10 @@ ABOUT = {
     "Role": "Full Stack Developer",
     "Since": 2020,
     "Based": "Petrópolis, RJ",
-    "Backend": [".NET 10", "ASP.NET Core", "EF Core", "RabbitMQ"],
+    "Backend": [".NET 10", "ASP.NET Core", "EF Core", "RabbitMQ", "Node.js", "Python"],
     "Frontend": ["Next.js", "React", "TypeScript"],
     "Infra": ["Docker", "Azure DevOps", "GitHub Actions", "VPS"],
-    "Data": ["PostgreSQL", "SQL Server"],
+    "Data": ["PostgreSQL", "SQL Server", "MySQL", "MongoDB"],
     "Focus": "do banco ao deploy, com ADR e testes",
 }
 

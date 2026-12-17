@@ -47,7 +47,7 @@
 ## <img src="profile/title-stack.svg" width="880" alt="05 Stack" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,nextjs,react,tailwind,nodejs,postgres,mysql,redis,rabbitmq,docker,azure,githubactions,linux,nginx,cloudflare,git&theme=dark&perline=10" alt="C#, .NET, TypeScript, JavaScript, Python, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, MySQL, Redis, RabbitMQ, Docker, Azure, GitHub Actions, Linux, Nginx, Cloudflare e Git" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,py,nextjs,react,tailwind,nodejs,postgres,mysql,mongodb,redis,rabbitmq,docker,azure,githubactions,linux,nginx,cloudflare,git&theme=dark&perline=11" alt="C#, .NET, TypeScript, JavaScript, Python, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Docker, Azure, GitHub Actions, Linux, Nginx, Cloudflare e Git" />
 </p>
 
 ▸ **BACKEND** &nbsp;<kbd>C#</kbd> <kbd>.NET 6 a 10</kbd> <kbd>ASP.NET Core</kbd> <kbd>ASP.NET MVC</kbd> <kbd>EF Core</kbd> <kbd>OData</kbd> <kbd>Hangfire</kbd> <kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>Python</kbd>
