@@ -43,7 +43,7 @@ PROJECTS = [
         "slug": "trevo",
         "name": "Trevo",
         "tag": "produto próprio · SaaS",
-        "status": "producao",
+        "status": "construcao",
         "desc": "Gestão de tarefas e demandas multi-tenant, mais simples e barata. "
                 "Fiz sozinho da arquitetura ao deploy.",
         "stack": [".NET 10", "Clean Arch", "PostgreSQL", "Next.js", "Caddy"],
