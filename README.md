@@ -14,7 +14,7 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 Sobre" />
 
 <p align="center">
-  <img src="profile/about.svg" width="880" alt="João Pedro Moura, Full Stack Developer desde 2020, em Petrópolis/RJ. Backend em .NET 10, ASP.NET Core, EF Core e RabbitMQ; front em Next.js, React e TypeScript; infra com Docker, Azure DevOps, GitHub Actions e VPS; dados em PostgreSQL e SQL Server." />
+  <img src="profile/about.svg" width="880" alt="João Pedro Moura, Full Stack Developer desde 2020, em Petrópolis/RJ. Backend em .NET 10, ASP.NET Core, EF Core, RabbitMQ, Node.js e Python; front em Next.js, React e TypeScript; infra com Docker, Azure DevOps, GitHub Actions e VPS; dados em PostgreSQL, SQL Server, MySQL e MongoDB." />
 </p>
 
 ## <img src="profile/title-numbers.svg" width="880" alt="02 Em números" />
