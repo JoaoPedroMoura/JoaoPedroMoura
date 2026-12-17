@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 90" width="880" height="90" role="img">
+<title>Rodapé: perfil atualizado diariamente pelo GitHub Actions</title>
+<rect x="0.5" y="0.5" width="879" height="89" rx="14" fill="#111111" stroke="#222222"/>
+<circle cx="30" cy="45" r="6" fill="#2ECC71"><animate attributeName="r" values="6;8;6" dur="2s" repeatCount="indefinite"/></circle>
+<text x="48" y="50" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="500" fill="#FFFFFF" text-anchor="start" >build passing · atualizado diariamente pelo GitHub Actions</text>
+<text x="856" y="50" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="400" fill="#888888" text-anchor="end" >obrigado pela visita :)</text>
+</svg>
