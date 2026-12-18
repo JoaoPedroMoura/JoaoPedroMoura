@@ -47,7 +47,7 @@ PROJECTS = [
         "desc": "Gestão de tarefas e demandas multi-tenant, mais simples e barata. "
                 "Fiz sozinho da arquitetura ao deploy.",
         "stack": [".NET 10", "Clean Arch", "PostgreSQL", "Next.js", "Caddy"],
-        "link": "https://trevo.trinarysolutions.com.br",
+        "link": "https://trevo-site.trinarysolutions.com.br",
     },
     {
         "slug": "plugin-jira",

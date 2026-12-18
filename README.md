@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/joaopedromouraferreira/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=E8005A" alt="LinkedIn" /></a>
 <a href="https://github.com/JoaoPedroMoura/JoaoPedroMoura/raw/main/curriculo-joao-pedro-moura.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-E8005A?style=for-the-badge&logo=readdotcv&logoColor=ffffff" alt="Baixar currículo em PDF" /></a>
-<a href="https://trevo.trinarysolutions.com.br"><img src="https://img.shields.io/badge/TREVO-111111?style=for-the-badge&logo=rocket&logoColor=E8005A" alt="Trevo" /></a>
+<a href="https://trevo-site.trinarysolutions.com.br"><img src="https://img.shields.io/badge/TREVO-111111?style=for-the-badge&logo=rocket&logoColor=E8005A" alt="Trevo" /></a>
 <a href="https://trinarysolutions.com.br"><img src="https://img.shields.io/badge/TRINARY%20SOLUTIONS-111111?style=for-the-badge&logo=googlechrome&logoColor=E8005A" alt="Trinary Solutions" /></a>
 
 </div>
@@ -32,7 +32,7 @@
 ## <img src="profile/title-projects.svg" width="880" alt="04 Projetos em destaque" />
 
 <p align="center">
-  <a href="https://trevo.trinarysolutions.com.br"><img src="profile/project-trevo.svg" width="49%" alt="Trevo: gestão de tarefas multi-tenant, em produção" /></a>
+  <a href="https://trevo-site.trinarysolutions.com.br"><img src="profile/project-trevo.svg" width="49%" alt="Trevo: gestão de tarefas multi-tenant, em produção" /></a>
   <img src="profile/project-plugin-jira.svg" width="49%" alt="Power BI for Jira: app multi-tenant do Atlassian Marketplace, migrado para .NET 10 com RabbitMQ" />
   <img src="profile/project-ranking.svg" width="49%" alt="Plataforma de Ranking para criadores de conteúdo: .NET 10, Next.js, PostgreSQL e SignalR" />
   <img src="profile/project-bots.svg" width="49%" alt="Bots de Comunidade no Telegram e no Discord, em Python" />
