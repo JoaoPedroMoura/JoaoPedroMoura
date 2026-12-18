@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 217" width="880" height="217" role="img">
-<title>1372 contribuições no último ano</title>
+<title>1386 contribuições no último ano</title>
 <rect x="0.5" y="0.5" width="879" height="216" rx="14" fill="#111111" stroke="#222222"/>
-<text x="24" y="30" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#888888" text-anchor="start" letter-spacing="1.5">1.372 CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
+<text x="24" y="30" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#888888" text-anchor="start" letter-spacing="1.5">1.386 CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
 <text x="40" y="91" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#4A4A4A" text-anchor="end" >seg</text>
 <text x="40" y="121" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#4A4A4A" text-anchor="end" >qua</text>
 <text x="40" y="151" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#4A4A4A" text-anchor="end" >sex</text>
-<rect x="48" y="126" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-18: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.00s" fill="freeze"/></rect>
 <rect x="48" y="141" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-19: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.00s" fill="freeze"/></rect>
 <rect x="48" y="156" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-20: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.00s" fill="freeze"/></rect>
 <rect x="63" y="66" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-21: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.02s" fill="freeze"/></rect>
@@ -380,7 +379,8 @@
 <rect x="828" y="81" width="12" height="12" rx="2.5" fill="#4A0020" opacity="0"><title>2026-12-14: 1</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
 <rect x="828" y="96" width="12" height="12" rx="2.5" fill="#4A0020" opacity="0"><title>2026-12-15: 5</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
 <rect x="828" y="111" width="12" height="12" rx="2.5" fill="#4A0020" opacity="0"><title>2026-12-16: 10</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
-<rect x="828" y="126" width="12" height="12" rx="2.5" fill="#4A0020" opacity="0"><title>2026-12-17: 7</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
+<rect x="828" y="126" width="12" height="12" rx="2.5" fill="#8F0038" opacity="0"><title>2026-12-17: 16</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
+<rect x="828" y="141" width="12" height="12" rx="2.5" fill="#4A0020" opacity="0"><title>2026-12-18: 5</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
 <text x="705" y="201" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#4A4A4A" text-anchor="end" >menos</text>
 <rect x="711" y="191" width="12" height="12" rx="2.5" fill="#1A1A1A"/>
 <rect x="726" y="191" width="12" height="12" rx="2.5" fill="#4A0020"/>
