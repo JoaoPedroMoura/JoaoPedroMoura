@@ -28,6 +28,8 @@ jobs:
           python-version: "3.12"
 
       - name: Gerar SVGs do conteúdo (header, cards, projetos)
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: python profile/gen_assets.py
 
       - name: Gerar estatísticas com dados reais (inclui privados)

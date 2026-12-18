@@ -2,6 +2,10 @@
 
 Uso: python profile/gen_assets.py
 """
+import json
+import os
+import re
+import urllib.request
 from pathlib import Path
 
 import config as C
@@ -166,11 +170,28 @@ def about_card():
 
 
 # ------------------------------------------------------------------ destaques
+def count_adrs(fallback):
+    token = os.environ.get("GH_TOKEN")
+    if not token:
+        return fallback
+    repo, path = C.ADR_SOURCE
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/contents/{path}",
+                                 headers={"Authorization": f"bearer {token}", "User-Agent": "profile"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            names = [f["name"] for f in json.load(r)]
+    except Exception as e:  # sem acesso ao repo não pode derrubar o resto do perfil
+        print("aviso: não consegui contar os ADRs:", e)
+        return fallback
+    return str(sum(1 for n in names if re.match(r"\d{4}-.*\.md$", n) and not n.startswith("0000")))
+
+
 def highlights():
-    H, n, gap = 150, len(C.HIGHLIGHTS), 16
+    items = [(count_adrs(num) if lab == "ADRs" else num, lab, sub, ci) for num, lab, sub, ci in C.HIGHLIGHTS]
+    H, n, gap = 150, len(items), 16
     tw = (W - gap * (n - 1)) / n
     body = []
-    for i, (num, lab, sub, ci) in enumerate(C.HIGHLIGHTS):
+    for i, (num, lab, sub, ci) in enumerate(items):
         c = ACCENTS[ci % len(ACCENTS)]
         x = i * (tw + gap)
         g = [panel(x, 0, tw, H),
@@ -179,7 +200,7 @@ def highlights():
              text(x + 20, 102, lab.upper(), 11.5, c, MONO, 700, "start", 'letter-spacing="1.5"'),
              text(x + 20, 124, sub, 12.5, MUTED, MONO)]
         body.append(fade_in("".join(g), 0.1 + i * 0.12, 10))
-    return svg(W, H, "\n".join(body), "; ".join(f"{a} {b} ({c})" for a, b, c, _ in C.HIGHLIGHTS))
+    return svg(W, H, "\n".join(body), "; ".join(f"{a} {b} ({c})" for a, b, c, _ in items))
 
 
 # ------------------------------------------------------------------ cards de projeto

@@ -32,9 +32,12 @@ ABOUT = {
 HIGHLIGHTS = [
     ("22", "projetos migrados", ".NET 6 → .NET 10", 0),
     ("5→1", "repositórios", "unificados em monorepo", 1),
-    ("15", "ADRs", "documentando o Trevo", 2),
+    ("25", "ADRs", "documentando o Trevo", 2),
     ("6", "anos de .NET", "do Framework ao .NET 10", 3),
 ]
+# Com GH_TOKEN, o número do item "ADRs" vira a contagem real de NNNN-*.md nesta pasta (sem o 0000 template).
+# Sem token ou se a API falhar, fica o valor escrito acima.
+ADR_SOURCE = ("JoaoPedroMoura/Trevo", "docs/adr")
 
 # Projetos em destaque. "status": producao | trabalho | construcao
 # "link" é opcional (repositório privado não precisa de link)
