@@ -281,7 +281,7 @@ def heatmap_3d(d):
     ndays = sum(len(w) for w in cal)
     info = [
         ("MELHOR DIA", f"{busiest[1]} contribuições", f"{bd.day:02d}/{bd.month:02d}/{bd.year}" if bd else "-"),
-        ("SEQUÊNCIA", f"{cur} dias", f"recorde: {best} dias"),
+        ("SEQUÊNCIA", f"{cur} {'dia' if cur == 1 else 'dias'}", f"recorde: {best} {'dia' if best == 1 else 'dias'}"),
         ("MÉDIA", f"{d['last_year'] / max(1, ndays):.1f} por dia", "no último ano"),
     ]
     body = [panel(0, 0, W, H),
