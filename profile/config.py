@@ -39,14 +39,14 @@ HIGHLIGHTS = [
 # Sem token ou se a API falhar, fica o valor escrito acima.
 ADR_SOURCE = ("JoaoPedroMoura/Trevo", "docs/adr")
 
-# Projetos em destaque. "status": producao | trabalho | construcao
+# Projetos em destaque. "status": producao | evolucao | trabalho | construcao
 # "link" é opcional (repositório privado não precisa de link)
 PROJECTS = [
     {
         "slug": "trevo",
         "name": "Trevo",
         "tag": "produto próprio · SaaS",
-        "status": "construcao",
+        "status": "evolucao",
         "desc": "Gestão de tarefas e demandas multi-tenant, mais simples e barata. "
                 "Fiz sozinho da arquitetura ao deploy.",
         "stack": [".NET 10", "Clean Arch", "PostgreSQL", "Next.js", "Caddy"],

@@ -206,6 +206,7 @@ def highlights():
 # ------------------------------------------------------------------ cards de projeto
 STATUS = {
     "producao": ("EM PRODUÇÃO", GREEN),
+    "evolucao": ("NO AR, EM EVOLUÇÃO", GREEN),
     "trabalho": ("NO TRABALHO", BLUE),
     "construcao": ("EM CONSTRUÇÃO", AMBER),
 }
