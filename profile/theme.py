@@ -13,7 +13,7 @@ PALETTES = {
         "BG": "#0A0A0A", "PANEL": "#111111", "PANEL2": "#1A1A1A", "BORDER": "#222222",
         "TEXT": "#FFFFFF", "BODY": "#A6A6A6", "MUTED": "#888888", "DIM": "#4A4A4A",
         "ACCENTS": ["#E8005A", "#FF1A6C", "#2ECC71", "#FFAA00"], "NAME_MID": "#FF7AA8",
-        "HEAT": ["#1A1A1A", "#4A0020", "#8F0038", "#E8005A", "#FF7AA8"],
+        "HEAT": ["#1A1A1A", "#5C0A2E", "#A3063F", "#F0146A", "#FFA3C4"],
     },
     "azul": {  # azul elétrico
         "BG": "#0b0f14", "PANEL": "#0f1620", "PANEL2": "#131c28", "BORDER": "#1f2b3a",

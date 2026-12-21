@@ -26,6 +26,8 @@ IGNORED = {"HTML", "CSS", "SCSS", "Dockerfile", "Shell", "PowerShell", "Batchfil
 SKIP_REPOS = {f"{C.USER}/{C.USER}"}
 
 MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+# Níveis de cor calculados pelo GitHub, na ordem da escala HEAT
+LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
 
 
 # ------------------------------------------------------------------ coleta
@@ -48,7 +50,7 @@ Q_RANGE = """query($login:String!,$from:DateTime!,$to:DateTime!){
     contributionsCollection(from:$from,to:$to){
       totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions
       restrictedContributionsCount
-      contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount } } }
+      contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount contributionLevel } } }
     } } }"""
 
 Q_REPOS = """query($login:String!,$cursor:String){
@@ -66,6 +68,7 @@ def collect(token):
     created = datetime.fromisoformat(year["createdAt"].replace("Z", "+00:00"))
     cal = year["contributionsCollection"]["contributionCalendar"]
     calendar = [[(d["date"], d["contributionCount"]) for d in w["contributionDays"]] for w in cal["weeks"]]
+    levels = {d["date"]: LEVELS.index(d["contributionLevel"]) for w in cal["weeks"] for d in w["contributionDays"]}
 
     total = commits = prs = reviews = 0
     for y in range(created.year, now.year + 1):
@@ -96,7 +99,8 @@ def collect(token):
     s = sum(shares.values()) or 1
     langs = sorted(([k, colors[k], v * 100 / s] for k, v in shares.items()), key=lambda x: -x[2])
     return {"total": total, "since": created.year, "commits": commits, "prs": prs, "reviews": reviews,
-            "repos": repos, "last_year": cal["totalContributions"], "langs": langs, "calendar": calendar}
+            "repos": repos, "last_year": cal["totalContributions"], "langs": langs, "calendar": calendar,
+            "levels": levels}
 
 
 def demo_data():
@@ -119,7 +123,8 @@ def demo_data():
     langs = [["C#", "#178600", 46.0], ["TypeScript", "#3178c6", 30.5], ["Python", "#3572A5", 10.2],
              ["JavaScript", "#f1e05a", 7.1], ["SQL", "#e38c00", 6.2]]
     return {"total": 4210, "since": 2019, "commits": 3380, "prs": 312, "reviews": 145, "repos": 38,
-            "last_year": sum(c for w in weeks for _, c in w), "langs": langs, "calendar": weeks}
+            "last_year": sum(c for w in weeks for _, c in w), "langs": langs, "calendar": weeks,
+            "levels": {ds: min(4, -(-c // 5)) for w in weeks for ds, c in w}}
 
 
 # ------------------------------------------------------------------ cálculos
@@ -139,13 +144,6 @@ def streaks(calendar):
 
 def fmt(n):
     return f"{n:,}".replace(",", ".")
-
-
-def level(c, mx):
-    if c == 0:
-        return 0
-    q = c / mx
-    return 1 if q < .25 else 2 if q < .5 else 3 if q < .75 else 4
 
 
 # ------------------------------------------------------------------ cards
@@ -204,7 +202,6 @@ def langs_card(d, limit=6):
 
 def heatmap_card(d):
     cal = d["calendar"]
-    mx = max((c for w in cal for _, c in w), default=1) or 1
     cell, gap = 12, 3
     x0, y0 = 48, 66
     H = y0 + 7 * (cell + gap) + 46
@@ -212,7 +209,7 @@ def heatmap_card(d):
             text(24, 30, f"{fmt(d['last_year'])} CONTRIBUIÇÕES NO ÚLTIMO ANO", 11, MUTED, MONO, 700, "start",
                  'letter-spacing="1.5"')]
     for i, lab in [(1, "seg"), (3, "qua"), (5, "sex")]:
-        body.append(text(x0 - 8, y0 + i * (cell + gap) + 10, lab, 10, DIM, MONO, 500, "end"))
+        body.append(text(x0 - 8, y0 + i * (cell + gap) + 10, lab, 10, MUTED, MONO, 500, "end"))
     last_month = None
     for wi, week in enumerate(cal):
         x = x0 + wi * (cell + gap)
@@ -220,20 +217,20 @@ def heatmap_card(d):
         if first.month != last_month and wi < len(cal) - 2:
             last_month = first.month
             if wi > 0 or first.day <= 7:
-                body.append(text(x, y0 - 8, MONTHS[first.month - 1], 10, DIM, MONO, 500))
+                body.append(text(x, y0 - 8, MONTHS[first.month - 1], 10, MUTED, MONO, 500))
         for ds, c in week:
             dd = date.fromisoformat(ds)
             row = (dd.weekday() + 1) % 7  # domingo no topo, igual ao GitHub
             delay = 0.02 * wi
             body.append(f'<rect x="{x}" y="{y0 + row * (cell + gap)}" width="{cell}" height="{cell}" rx="2.5" '
-                        f'fill="{HEAT[level(c, mx)]}" opacity="0"><title>{ds}: {c}</title>'
+                        f'fill="{HEAT[d["levels"][ds]]}" opacity="0"><title>{ds}: {c}</title>'
                         f'<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="{delay:.2f}s" '
                         f'fill="freeze"/></rect>')
     lx = W - 24 - 5 * (cell + gap) - 70
-    body.append(text(lx - 6, H - 16, "menos", 10, DIM, MONO, 500, "end"))
+    body.append(text(lx - 6, H - 16, "menos", 10, MUTED, MONO, 500, "end"))
     for i, c in enumerate(HEAT):
         body.append(f'<rect x="{lx + i * (cell + gap)}" y="{H - 26}" width="{cell}" height="{cell}" rx="2.5" fill="{c}"/>')
-    body.append(text(lx + 5 * (cell + gap) + 4, H - 16, "mais", 10, DIM, MONO, 500))
+    body.append(text(lx + 5 * (cell + gap) + 4, H - 16, "mais", 10, MUTED, MONO, 500))
     return svg(W, H, "\n".join(body), f"{d['last_year']} contribuições no último ano")
 
 
@@ -265,7 +262,7 @@ def heatmap_3d(d):
     polys = []
     for row, wi, c, ds in cells:
         h = 1.5 + (c / mx) ** 0.8 * hmax if c else 1.5
-        top = tops[level(c, mx)]
+        top = tops[d["levels"][ds]]
         w0, w1, r0, r1 = wi + g, wi + 1 - g, row + g, row + 1 - g
         t = [pt(w0, r0, h), pt(w1, r0, h), pt(w1, r1, h), pt(w0, r1, h)]
         front = [pt(w0, r1, h), pt(w1, r1, h), pt(w1, r1), pt(w0, r1)]
