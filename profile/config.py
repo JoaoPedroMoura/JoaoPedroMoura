@@ -1,5 +1,7 @@
 """Todo o conteúdo do perfil fica aqui. Edite este arquivo e rode `python profile/gen_assets.py`."""
 
+from datetime import date
+
 USER = "JoaoPedroMoura"
 
 # Paleta de cores: cdb | azul | dotnet | terminal | sunset | synthwave | claro
@@ -33,7 +35,7 @@ HIGHLIGHTS = [
     ("22", "projetos migrados", ".NET 6 → .NET 10", 0),
     ("5→1", "repositórios", "unificados em monorepo", 1),
     ("25", "ADRs", "documentando o Trevo", 2),
-    ("6", "anos de .NET", "do Framework ao .NET 10", 3),
+    (str(date.today().year - 2020), "anos de .NET", "do Framework ao .NET 10", 3),
 ]
 # Com GH_TOKEN, o número do item "ADRs" vira a contagem real de NNNN-*.md nesta pasta (sem o 0000 template).
 # Sem token ou se a API falhar, fica o valor escrito acima.

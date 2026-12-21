@@ -207,7 +207,7 @@ def highlights():
 STATUS = {
     "producao": ("EM PRODUÇÃO", GREEN),
     "evolucao": ("NO AR, EM EVOLUÇÃO", GREEN),
-    "trabalho": ("NO TRABALHO", BLUE),
+    "trabalho": ("NO TRABALHO", BODY),
     "construcao": ("EM CONSTRUÇÃO", AMBER),
 }
 

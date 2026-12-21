@@ -21,7 +21,7 @@ W = 880
 
 # Linguagens que só poluem o gráfico
 IGNORED = {"HTML", "CSS", "SCSS", "Dockerfile", "Shell", "PowerShell", "Batchfile", "Makefile", "Procfile",
-           "Jupyter Notebook", "TSQL", "PLpgSQL", "Smarty", "Mako"}
+           "Jupyter Notebook", "Just", "TSQL", "PLpgSQL", "Smarty", "Mako"}
 # Repositórios a ignorar (nome ou dono/nome)
 SKIP_REPOS = {f"{C.USER}/{C.USER}"}
 
@@ -152,7 +152,7 @@ def stats_card(d):
     tiles = [
         (fmt(d["total"]), "contribuições", f"desde {d['since']}", BLUE),
         (fmt(d["commits"]), "commits", "públicos + privados", PURPLE),
-        (fmt(d["prs"] + d["reviews"]), "PRs e reviews", f"{fmt(d['prs'])} abertos · {fmt(d['reviews'])} revisados", GREEN),
+        (fmt(d["prs"]), "PRs abertos", "incluindo privados", GREEN),
         (f"{cur}d", "sequência atual", f"recorde do ano: {best}d", AMBER),
     ]
     H, gap = 150, 16
@@ -169,7 +169,7 @@ def stats_card(d):
 
 
 def langs_card(d, limit=6):
-    langs = d["langs"][:limit]
+    langs = [l for l in d["langs"] if l[2] >= 1][:limit]  # o resto cai em "Outras"
     other = 100 - sum(p for _, _, p in langs)
     if other > 0.5:
         langs = langs + [["Outras", DIM, other]]
