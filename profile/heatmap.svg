@@ -5,7 +5,6 @@
 <text x="40" y="91" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#888888" text-anchor="end" >seg</text>
 <text x="40" y="121" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#888888" text-anchor="end" >qua</text>
 <text x="40" y="151" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#888888" text-anchor="end" >sex</text>
-<rect x="48" y="126" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-25: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.00s" fill="freeze"/></rect>
 <rect x="48" y="141" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-26: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.00s" fill="freeze"/></rect>
 <rect x="48" y="156" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-27: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.00s" fill="freeze"/></rect>
 <rect x="63" y="66" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2025-12-28: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="0.02s" fill="freeze"/></rect>
@@ -382,6 +381,7 @@
 <rect x="828" y="96" width="12" height="12" rx="2.5" fill="#5C0A2E" opacity="0"><title>2026-12-22: 3</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
 <rect x="828" y="111" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2026-12-23: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
 <rect x="828" y="126" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2026-12-24: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
+<rect x="828" y="141" width="12" height="12" rx="2.5" fill="#1A1A1A" opacity="0"><title>2026-12-25: 0</title><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.04s" fill="freeze"/></rect>
 <text x="705" y="201" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="500" fill="#888888" text-anchor="end" >menos</text>
 <rect x="711" y="191" width="12" height="12" rx="2.5" fill="#1A1A1A"/>
 <rect x="726" y="191" width="12" height="12" rx="2.5" fill="#5C0A2E"/>
